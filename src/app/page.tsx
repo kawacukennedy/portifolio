@@ -52,7 +52,7 @@ export default function Home() {
                 transition={{ duration: 0.6, delay: 0.05 }}
                 className="mt-6 text-lg leading-relaxed text-foreground/80 max-w-2xl"
               >
-                I’m Kennedy, a 16-year-old AI Engineer and frontend developer. My work spans from
+                I’m Kennedy, an AI Engineer and frontend developer. My work spans from
                 cutting-edge computer vision systems to immersive web design. I aim to merge
                 intelligence with beauty in every project.
               </motion.p>
